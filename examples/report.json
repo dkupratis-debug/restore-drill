@@ -1,0 +1,12 @@
+{
+  "changed": [
+    "config/service.conf"
+  ],
+  "missing": [
+    "config/retention.conf"
+  ],
+  "status": "different",
+  "unexpected": [
+    "notes/extra.txt"
+  ]
+}
