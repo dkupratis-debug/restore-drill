@@ -1,10 +1,19 @@
 # Restore Drill
 
+[![CI](https://github.com/dkupratis-debug/restore-drill/actions/workflows/ci.yml/badge.svg)](https://github.com/dkupratis-debug/restore-drill/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **Three files went into the backup. Three came back. Would you sign off?**
 
 In the fictional restore, the count is right but the contents are wrong. This Python command compares a directory against a SHA-256 manifest and reports changed, missing and unexpected files separately.
 
 [Sample report](examples/report.json) · [Tests](tests/) · [Security](SECURITY.md) · [Follow Dave on GitHub](https://github.com/dkupratis-debug)
+
+## Demo
+
+![Terminal recording of restore-drill snapshotting examples/baseline, verifying the matching baseline restore, then verifying examples/altered and reporting a changed, missing, and unexpected file](assets/demo.gif)
+
+Recorded run of the sample commands: snapshot `examples/baseline` (3 files), verify that baseline as a match, then verify `examples/altered`. The last comparison reports `config/service.conf` as changed, `config/retention.conf` as missing, and `notes/extra.txt` as unexpected, and `echo $?` prints `1`.
 
 ## Try the restore
 
